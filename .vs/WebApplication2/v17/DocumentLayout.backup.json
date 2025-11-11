@@ -1,0 +1,740 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|c:\\users\\fatima\\source\\repos\\webapplication2\\webapplication2\\models\\modelbuilderextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\models\\modelbuilderextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|c:\\users\\fatima\\source\\repos\\webapplication2\\webapplication2\\models\\sqlemployeerepositoryclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\models\\sqlemployeerepositoryclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|c:\\users\\fatima\\source\\repos\\webapplication2\\webapplication2\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|c:\\users\\fatima\\source\\repos\\webapplication2\\webapplication2\\models\\viewmodel\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\models\\viewmodel\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|c:\\users\\fatima\\source\\repos\\webapplication2\\webapplication2\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|c:\\users\\fatima\\source\\repos\\webapplication2\\webapplication2\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|c:\\users\\fatima\\source\\repos\\webapplication2\\webapplication2\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|c:\\users\\fatima\\source\\repos\\webapplication2\\webapplication2\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|c:\\users\\fatima\\source\\repos\\webapplication2\\webapplication2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|c:\\users\\fatima\\source\\repos\\webapplication2\\webapplication2\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|c:\\users\\fatima\\source\\repos\\webapplication2\\webapplication2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|c:\\users\\fatima\\source\\repos\\webapplication2\\webapplication2\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|c:\\users\\fatima\\source\\repos\\webapplication2\\webapplication2\\controllers\\errorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\controllers\\errorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|c:\\users\\fatima\\source\\repos\\webapplication2\\webapplication2\\views\\home\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\views\\home\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|c:\\users\\fatima\\source\\repos\\webapplication2\\webapplication2\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|c:\\users\\fatima\\source\\repos\\webapplication2\\webapplication2\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|c:\\users\\fatima\\source\\repos\\webapplication2\\webapplication2\\models\\viewmodel\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\models\\viewmodel\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|c:\\users\\fatima\\source\\repos\\webapplication2\\webapplication2\\models\\endepartment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\models\\endepartment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|c:\\users\\fatima\\source\\repos\\webapplication2\\webapplication2\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|c:\\users\\fatima\\source\\repos\\webapplication2\\webapplication2\\models\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\models\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|c:\\users\\fatima\\source\\repos\\webapplication2\\webapplication2\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|c:\\users\\fatima\\source\\repos\\webapplication2\\webapplication2\\views\\shared\\notfound.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\views\\shared\\notfound.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|c:\\users\\fatima\\source\\repos\\webapplication2\\webapplication2\\migrations\\20250810115553_addingidentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\migrations\\20250810115553_addingidentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|c:\\users\\fatima\\source\\repos\\webapplication2\\webapplication2\\nlog.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\nlog.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|c:\\users\\fatima\\source\\repos\\webapplication2\\webapplication2\\libman.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\libman.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|c:\\users\\fatima\\source\\repos\\webapplication2\\webapplication2\\nlog.config||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\nlog.config||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|c:\\users\\fatima\\source\\repos\\webapplication2\\webapplication2\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|c:\\users\\fatima\\source\\repos\\webapplication2\\webapplication2\\webapplication2.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\webapplication2.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|c:\\users\\fatima\\source\\repos\\webapplication2\\webapplication2\\views\\home\\employeenotfound.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\views\\home\\employeenotfound.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|c:\\users\\fatima\\source\\repos\\webapplication2\\webapplication2\\controllers\\detailscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\controllers\\detailscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|c:\\users\\fatima\\source\\repos\\webapplication2\\webapplication2\\views\\home\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\views\\home\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|c:\\users\\fatima\\source\\repos\\webapplication2\\webapplication2\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|c:\\users\\fatima\\source\\repos\\webapplication2\\webapplication2\\models\\viewmodel\\employeeeditviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\models\\viewmodel\\employeeeditviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|c:\\users\\fatima\\source\\repos\\webapplication2\\webapplication2\\models\\viewmodel\\employeecreateviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\models\\viewmodel\\employeecreateviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|c:\\users\\fatima\\source\\repos\\webapplication2\\webapplication2\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|c:\\users\\fatima\\source\\repos\\webapplication2\\webapplication2\\views\\home\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\views\\home\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|c:\\users\\fatima\\source\\repos\\webapplication2\\webapplication2\\models\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\models\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/EmployeeDb/True/SqlTable/dbo.Employees.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|c:\\users\\fatima\\source\\repos\\webapplication2\\webapplication2\\migrations\\20250802080031_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\migrations\\20250802080031_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|c:\\users\\fatima\\source\\repos\\webapplication2\\webapplication2\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|c:\\users\\fatima\\source\\repos\\webapplication2\\webapplication2\\wwwroot\\lib\\jquery\\jquery.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\wwwroot\\lib\\jquery\\jquery.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|c:\\users\\fatima\\source\\repos\\webapplication2\\webapplication2\\migrations\\20250802082135_seddingdatafromextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\migrations\\20250802082135_seddingdatafromextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|c:\\users\\fatima\\source\\repos\\webapplication2\\webapplication2\\migrations\\20250802081328_seddingdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\migrations\\20250802081328_seddingdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|c:\\users\\fatima\\source\\repos\\webapplication2\\webapplication2\\migrations\\20250803101903_addingphotopathpropertymakeinnullable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\migrations\\20250803101903_addingphotopathpropertymakeinnullable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|c:\\users\\fatima\\source\\repos\\webapplication2\\webapplication2\\migrations\\20250803100858_addingphotopathproperty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C08D4D2-0685-4C9A-86B6-0EC5590A4D85}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\migrations\\20250803100858_addingphotopathproperty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RegisterViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Models\\ViewModel\\RegisterViewModel.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Models\\ViewModel\\RegisterViewModel.cs",
+              "ToolTip": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Models\\ViewModel\\RegisterViewModel.cs",
+              "RelativeToolTip": "WebApplication2\\Models\\ViewModel\\RegisterViewModel.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAIAxwAoAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T16:30:29.276Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Models\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Models\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Models\\AppDbContext.cs",
+              "RelativeToolTip": "WebApplication2\\Models\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T16:35:12.422Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SqlEmployeeRepositoryClass.cs",
+              "DocumentMoniker": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Models\\SqlEmployeeRepositoryClass.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Models\\SqlEmployeeRepositoryClass.cs",
+              "ToolTip": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Models\\SqlEmployeeRepositoryClass.cs",
+              "RelativeToolTip": "WebApplication2\\Models\\SqlEmployeeRepositoryClass.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAgwC4AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T17:17:12.932Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ModelBuilderExtension.cs",
+              "DocumentMoniker": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Models\\ModelBuilderExtension.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Models\\ModelBuilderExtension.cs",
+              "ToolTip": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Models\\ModelBuilderExtension.cs",
+              "RelativeToolTip": "WebApplication2\\Models\\ModelBuilderExtension.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAADgvxoAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T08:18:33.758Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "WebApplication2\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAEwCQAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T16:32:57.993Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "WebApplication2\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "WebApplication2\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAqwBYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-23T13:02:25.368Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Views\\Home\\Create.cshtml",
+              "RelativeDocumentMoniker": "WebApplication2\\Views\\Home\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Views\\Home\\Create.cshtml",
+              "RelativeToolTip": "WebApplication2\\Views\\Home\\Create.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAgwEgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-27T11:42:09.737Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "WebApplication2\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Properties\\launchSettings.json",
+              "RelativeToolTip": "WebApplication2\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAkwBoAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-05T11:21:38.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\appsettings.json",
+              "RelativeDocumentMoniker": "WebApplication2\\appsettings.json",
+              "ToolTip": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\appsettings.json",
+              "RelativeToolTip": "WebApplication2\\appsettings.json",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAcwAkAAABiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-30T16:49:25.767Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "WebApplication2\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAmwAYAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T16:22:15.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "WebApplication2\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "WebApplication2\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-10T07:57:09.638Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "WebApplication2\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\appsettings.Development.json",
+              "RelativeToolTip": "WebApplication2\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-09T11:14:50.793Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ErrorController.cs",
+              "DocumentMoniker": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Controllers\\ErrorController.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Controllers\\ErrorController.cs",
+              "ToolTip": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Controllers\\ErrorController.cs",
+              "RelativeToolTip": "WebApplication2\\Controllers\\ErrorController.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAA4wCEAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T11:17:12.019Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Program.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Program.cs",
+              "ToolTip": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Program.cs",
+              "RelativeToolTip": "WebApplication2\\Program.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAlwDYAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-13T05:58:25.439Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "WebApplication2\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T15:14:03.992Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebApplication2\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "WebApplication2\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAB+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-19T16:23:56.383Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ENDepartment.cs",
+              "DocumentMoniker": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Models\\ENDepartment.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Models\\ENDepartment.cs",
+              "ToolTip": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Models\\ENDepartment.cs",
+              "RelativeToolTip": "WebApplication2\\Models\\ENDepartment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-27T11:43:55.98Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "WebApplication2\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "WebApplication2\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAADYAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-27T10:48:49.023Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Models\\ViewModel\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Models\\ViewModel\\LoginViewModel.cs",
+              "ToolTip": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Models\\ViewModel\\LoginViewModel.cs",
+              "RelativeToolTip": "WebApplication2\\Models\\ViewModel\\LoginViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T13:01:43.53Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "WebApplication2\\Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "WebApplication2\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAABEAAAAAAAAAAAAEwBsAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-12T16:29:57.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IEmployeeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Models\\IEmployeeRepository.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Models\\IEmployeeRepository.cs",
+              "ToolTip": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Models\\IEmployeeRepository.cs",
+              "RelativeToolTip": "WebApplication2\\Models\\IEmployeeRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwAcAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-27T10:39:22.946Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "NotFound.cshtml",
+              "DocumentMoniker": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Views\\Shared\\NotFound.cshtml",
+              "RelativeDocumentMoniker": "WebApplication2\\Views\\Shared\\NotFound.cshtml",
+              "ToolTip": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Views\\Shared\\NotFound.cshtml",
+              "RelativeToolTip": "WebApplication2\\Views\\Shared\\NotFound.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-12T16:37:50.903Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "20250810115553_AddingIdentity.cs",
+              "DocumentMoniker": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Migrations\\20250810115553_AddingIdentity.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Migrations\\20250810115553_AddingIdentity.cs",
+              "ToolTip": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Migrations\\20250810115553_AddingIdentity.cs",
+              "RelativeToolTip": "WebApplication2\\Migrations\\20250810115553_AddingIdentity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T11:55:54.064Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "nlog.config",
+              "DocumentMoniker": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\nlog.config",
+              "RelativeDocumentMoniker": "WebApplication2\\nlog.config",
+              "ToolTip": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\nlog.config",
+              "RelativeToolTip": "WebApplication2\\nlog.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-08-10T10:49:24.387Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "nlog.config",
+              "DocumentMoniker": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\nlog.config",
+              "RelativeDocumentMoniker": "WebApplication2\\nlog.config",
+              "ToolTip": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\nlog.config",
+              "RelativeToolTip": "WebApplication2\\nlog.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-08-10T10:42:45.838Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "libman.json",
+              "DocumentMoniker": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\libman.json",
+              "RelativeDocumentMoniker": "WebApplication2\\libman.json",
+              "ToolTip": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\libman.json",
+              "RelativeToolTip": "WebApplication2\\libman.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-10T10:43:37.371Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "WebApplication2\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "WebApplication2\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-19T16:23:58.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "WebApplication2\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "WebApplication2\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-08-03T10:10:25.934Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Views\\Home\\Edit.cshtml",
+              "RelativeDocumentMoniker": "WebApplication2\\Views\\Home\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Views\\Home\\Edit.cshtml",
+              "RelativeToolTip": "WebApplication2\\Views\\Home\\Edit.cshtml",
+              "ViewState": "AgIAACUAAAAAAAAAAAAgwDEAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-05T09:12:20.103Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "EmployeeNotFound.cshtml",
+              "DocumentMoniker": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Views\\Home\\EmployeeNotFound.cshtml",
+              "RelativeDocumentMoniker": "WebApplication2\\Views\\Home\\EmployeeNotFound.cshtml",
+              "ToolTip": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Views\\Home\\EmployeeNotFound.cshtml",
+              "RelativeToolTip": "WebApplication2\\Views\\Home\\EmployeeNotFound.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-05T11:03:18.04Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "WebApplication2",
+              "DocumentMoniker": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\WebApplication2.csproj",
+              "RelativeDocumentMoniker": "WebApplication2\\WebApplication2.csproj",
+              "ToolTip": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\WebApplication2.csproj",
+              "RelativeToolTip": "WebApplication2\\WebApplication2.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-05T11:21:26.108Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "DetailsController.cs",
+              "DocumentMoniker": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Controllers\\DetailsController.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Controllers\\DetailsController.cs",
+              "ToolTip": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Controllers\\DetailsController.cs",
+              "RelativeToolTip": "WebApplication2\\Controllers\\DetailsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-13T09:19:32.764Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "EmployeeEditViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Models\\ViewModel\\EmployeeEditViewModel.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Models\\ViewModel\\EmployeeEditViewModel.cs",
+              "ToolTip": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Models\\ViewModel\\EmployeeEditViewModel.cs",
+              "RelativeToolTip": "WebApplication2\\Models\\ViewModel\\EmployeeEditViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAUAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T09:08:46.961Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "EmployeeCreateViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Models\\ViewModel\\EmployeeCreateViewModel.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Models\\ViewModel\\EmployeeCreateViewModel.cs",
+              "ToolTip": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Models\\ViewModel\\EmployeeCreateViewModel.cs",
+              "RelativeToolTip": "WebApplication2\\Models\\ViewModel\\EmployeeCreateViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T09:43:51.084Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Models\\Employee.cs",
+              "RelativeToolTip": "WebApplication2\\Models\\Employee.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAwBMAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-27T10:38:16.973Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Views\\Home\\Details.cshtml",
+              "RelativeDocumentMoniker": "WebApplication2\\Views\\Home\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Views\\Home\\Details.cshtml",
+              "RelativeToolTip": "WebApplication2\\Views\\Home\\Details.cshtml",
+              "ViewState": "AgIAACkAAAAAAAAAAAAgwCoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-27T10:42:30.104Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "20250803101903_AddingPhotoPathPropertymakeinNullable.cs",
+              "DocumentMoniker": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Migrations\\20250803101903_AddingPhotoPathPropertymakeinNullable.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Migrations\\20250803101903_AddingPhotoPathPropertymakeinNullable.cs",
+              "ToolTip": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Migrations\\20250803101903_AddingPhotoPathPropertymakeinNullable.cs",
+              "RelativeToolTip": "WebApplication2\\Migrations\\20250803101903_AddingPhotoPathPropertymakeinNullable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T10:19:03.332Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "20250803100858_AddingPhotoPathProperty.cs",
+              "DocumentMoniker": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Migrations\\20250803100858_AddingPhotoPathProperty.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Migrations\\20250803100858_AddingPhotoPathProperty.cs",
+              "ToolTip": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Migrations\\20250803100858_AddingPhotoPathProperty.cs",
+              "RelativeToolTip": "WebApplication2\\Migrations\\20250803100858_AddingPhotoPathProperty.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T10:08:58.798Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "EmployeeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Models\\EmployeeRepository.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Models\\EmployeeRepository.cs",
+              "ToolTip": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Models\\EmployeeRepository.cs",
+              "RelativeToolTip": "WebApplication2\\Models\\EmployeeRepository.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAjwCwAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-27T10:38:39.49Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "dbo.Employees.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/EmployeeDb/True/SqlTable/dbo.Employees.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/EmployeeDb/True/SqlTable/dbo.Employees.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-08-02T08:23:02.847Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "20250802082135_SeddingDataFromExtension.cs",
+              "DocumentMoniker": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Migrations\\20250802082135_SeddingDataFromExtension.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Migrations\\20250802082135_SeddingDataFromExtension.cs",
+              "ToolTip": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Migrations\\20250802082135_SeddingDataFromExtension.cs",
+              "RelativeToolTip": "WebApplication2\\Migrations\\20250802082135_SeddingDataFromExtension.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T08:21:35.98Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "20250802080031_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Migrations\\20250802080031_InitialCreate.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Migrations\\20250802080031_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Migrations\\20250802080031_InitialCreate.cs",
+              "RelativeToolTip": "WebApplication2\\Migrations\\20250802080031_InitialCreate.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T08:00:32.534Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "20250802081328_SeddingData.cs",
+              "DocumentMoniker": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Migrations\\20250802081328_SeddingData.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Migrations\\20250802081328_SeddingData.cs",
+              "ToolTip": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Migrations\\20250802081328_SeddingData.cs",
+              "RelativeToolTip": "WebApplication2\\Migrations\\20250802081328_SeddingData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T08:13:28.514Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "AppDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Migrations\\AppDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeToolTip": "WebApplication2\\Migrations\\AppDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T08:00:51.716Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "jquery.js",
+              "DocumentMoniker": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\wwwroot\\lib\\jquery\\jquery.js",
+              "RelativeDocumentMoniker": "WebApplication2\\wwwroot\\lib\\jquery\\jquery.js",
+              "ToolTip": "C:\\Users\\Fatima\\source\\repos\\WebApplication2\\WebApplication2\\wwwroot\\lib\\jquery\\jquery.js",
+              "RelativeToolTip": "WebApplication2\\wwwroot\\lib\\jquery\\jquery.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-07-27T11:25:36.499Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+﻿﻿
+@* <body>
+    <h3>@ViewData["Title"]</h3>
+
+    @{
+        var employee = ViewData["Employee"] as Employee;
+    }
+
+   <div>
+       Name:@employee.Name
+   </div>
+    <div>
+       Age:@employee.Age
+   </div>
+    <div>
+        Designation:@employee.Designation
+    </div>
+</body>
+ *@
+
+@* <body>
+    <h3>@ViewBag.Title</h3>
+
+    <div>
+        Name:@ViewBag.Model.Name
+    </div>
+    <div>
+        Age:@ViewBag.Model.Age
+    </div>
+    <div>
+        Designation:@ViewBag.Model.Salary
+    </div>
+</body>
+ *@
+ @model WebApplication2.Models.Employee
+<body>
+    <h3>@ViewBag.Title</h3>
+
+    <div>
+        Name:@Model.Name
+    </div>
+    <div>
+        Email:@Model.Email
+    </div>
+    <div>
+        Designation:@Model.Department
+    </div>
+</body>
+
